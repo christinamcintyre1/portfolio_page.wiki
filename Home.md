@@ -1,0 +1,1 @@
+This is my first attempt at making my very own webpage from ground zero. I am currently taking courses at MIT to earn the Full Stack Development Certificate in April 2022. I would like to add more pictures, details about myself, and some animation.
